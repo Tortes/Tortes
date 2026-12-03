@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="310" viewBox="0 0 840 310" role="img">
+<title>Tortes. Developer tooling, editors and experiments.</title>
+<style>text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}.label{font-family:ui-monospace,monospace;font-weight:700;letter-spacing:2px}.flower{animation:orbit 24s linear infinite}.spark{animation:bob 4s ease-in-out infinite}.float{animation:bob 5s ease-in-out infinite reverse}.intro{animation:enter .65s ease-out both}@keyframes orbit{to{transform:rotate(360deg)}}@keyframes bob{50%{transform:translateY(8px)}}@keyframes enter{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><clipPath id="frame"><rect width="840" height="310" rx="34"/></clipPath><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#d8ccff" opacity=".42"/></pattern></defs>
+<rect width="840" height="310" rx="34" fill="#f4f0ff"/>
+<g clip-path="url(#frame)">
+<circle cx="759" cy="136" r="216" fill="#ece5ff"/><rect x="525" y="0" width="315" height="310" fill="url(#dots)"/>
+<path d="M525 242 Q674 272 849 65 M580 310 Q746 298 840 203" fill="none" stroke="#dbd2f3" stroke-width="2"/>
+<g transform="translate(681 149)"><path class="flower" d="M91.0 0.0 L89.8 4.7 L86.6 9.1 L81.7 12.9 L76.0 16.2 L70.5 18.9 L65.9 21.4 L62.8 24.1 L61.4 27.4 L61.7 31.5 L63.2 36.5 L65.2 42.3 L66.9 48.6 L67.6 54.8 L66.9 60.2 L64.3 64.3 L60.2 66.9 L54.8 67.6 L48.6 66.9 L42.3 65.2 L36.5 63.2 L31.5 61.7 L27.4 61.4 L24.1 62.8 L21.4 65.9 L18.9 70.5 L16.2 76.0 L12.9 81.7 L9.1 86.6 L4.7 89.8 L0.0 91.0 L-4.7 89.8 L-9.1 86.6 L-12.9 81.7 L-16.2 76.0 L-18.9 70.5 L-21.4 65.9 L-24.1 62.8 L-27.4 61.4 L-31.5 61.7 L-36.5 63.2 L-42.3 65.2 L-48.6 66.9 L-54.8 67.6 L-60.2 66.9 L-64.3 64.3 L-66.9 60.2 L-67.6 54.8 L-66.9 48.6 L-65.2 42.3 L-63.2 36.5 L-61.7 31.5 L-61.4 27.4 L-62.8 24.1 L-65.9 21.4 L-70.5 18.9 L-76.0 16.2 L-81.7 12.9 L-86.6 9.1 L-89.8 4.7 L-91.0 0.0 L-89.8 -4.7 L-86.6 -9.1 L-81.7 -12.9 L-76.0 -16.2 L-70.5 -18.9 L-65.9 -21.4 L-62.8 -24.1 L-61.4 -27.4 L-61.7 -31.5 L-63.2 -36.5 L-65.2 -42.3 L-66.9 -48.6 L-67.6 -54.8 L-66.9 -60.2 L-64.3 -64.3 L-60.2 -66.9 L-54.8 -67.6 L-48.6 -66.9 L-42.3 -65.2 L-36.5 -63.2 L-31.5 -61.7 L-27.4 -61.4 L-24.1 -62.8 L-21.4 -65.9 L-18.9 -70.5 L-16.2 -76.0 L-12.9 -81.7 L-9.1 -86.6 L-4.7 -89.8 L-0.0 -91.0 L4.7 -89.8 L9.1 -86.6 L12.9 -81.7 L16.2 -76.0 L18.9 -70.5 L21.4 -65.9 L24.1 -62.8 L27.4 -61.4 L31.5 -61.7 L36.5 -63.2 L42.3 -65.2 L48.6 -66.9 L54.8 -67.6 L60.2 -66.9 L64.3 -64.3 L66.9 -60.2 L67.6 -54.8 L66.9 -48.6 L65.2 -42.3 L63.2 -36.5 L61.7 -31.5 L61.4 -27.4 L62.8 -24.1 L65.9 -21.4 L70.5 -18.9 L76.0 -16.2 L81.7 -12.9 L86.6 -9.1 L89.8 -4.7 Z" fill="#d8ccff"/><circle r="61" fill="#292039"/><text x="0" y="23" text-anchor="middle" font-size="68" font-weight="850" fill="#d8ccff">T</text></g>
+<g transform="translate(777 65)"><path class="spark" d="M0 -33 Q6 -6 33 0 Q6 6 0 33 Q-6 6 -33 0 Q-6 -6 0 -33Z" fill="#ffd6c8"/></g>
+<g transform="translate(581 229)"><rect class="float" x="-23" y="-14" width="46" height="28" rx="14" fill="#bcebd8"/></g>
+</g>
+<g class="intro">
+<rect x="42" y="37" width="173" height="36" rx="18" fill="#d8ccff"/><text class="label" x="58" y="60" fill="#292039" font-size="13">GITHUB PROFILE</text>
+<text x="39" y="158" font-size="92" font-weight="850" letter-spacing="-5" fill="#252038">Tortes</text>
+<text x="44" y="204" font-size="26" font-weight="600" fill="#514861">Developer tooling, editors &amp; experiments.</text>
+<g class="label" font-size="13" fill="#252038"><rect x="44" y="240" width="77" height="33" rx="16" fill="#dbd2f3"/><text x="64" y="261">RUST</text><rect x="130" y="240" width="66" height="33" rx="16" fill="#dbd2f3"/><text x="149" y="261">C++</text><rect x="205" y="240" width="81" height="33" rx="16" fill="#dbd2f3"/><text x="226" y="261">TAURI</text></g>
+</g>
+</svg>
