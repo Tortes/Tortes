@@ -1,0 +1,1 @@
+Profile SVGs generated with [Expressive Profile v1](https://github.com/metawka/expressive-profile/tree/v1) by metawka. Typography: Google Sans Flex and Roboto Flex (OFL). Icons: Google Material Symbols (Apache-2.0) and Simple Icons (CC0); brand marks remain the property of their respective owners.
